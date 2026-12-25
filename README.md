@@ -1,4 +1,4 @@
-# PineCone packages
+# Practice list (temporary, for testing)
 
 The public list of packages for [PineCone: The EverGreen Programming Language](https://github.com/EverGreen-PineCone/PineCone). Everything here is public.
 

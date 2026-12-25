@@ -2,7 +2,7 @@
   "auth": {
     "branch": "main",
     "github_client_id": "Iv23liOYV04hozKZSobB",
-    "repo": "EverGreen-PineCone/ppm-packages"
+    "repo": "EverGreen-PineCone/ppm-practice"
   },
   "packages": {},
   "pinecone": {
@@ -17,6 +17,6 @@
   },
   "registry": {
     "name": "PineCone packages",
-    "repo": "EverGreen-PineCone/ppm-packages"
+    "repo": "EverGreen-PineCone/ppm-practice"
   }
 }
