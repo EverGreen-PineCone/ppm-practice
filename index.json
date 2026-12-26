@@ -21,6 +21,12 @@
           "entry": "main.pnc",
           "sha256": "f313f07b2822038866d941582188754f75f99cca307a3361f8c98a46b6901720",
           "url": "packages/silly-test/silly-test-1.0.0.tar.gz"
+        },
+        "1.1.0": {
+          "dependencies": [],
+          "entry": "main.pnc",
+          "sha256": "563144a26e7a65d6535fa25fe62868bf8ab06e183bd0b017036b8beac863d3f1",
+          "url": "packages/silly-test/silly-test-1.1.0.tar.gz"
         }
       }
     }

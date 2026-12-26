@@ -1,0 +1,12 @@
+{
+  "name": "silly-test",
+  "version": "1.1.0",
+  "description": "A silly package to test publishing",
+  "license": "MIT",
+  "sha256": "563144a26e7a65d6535fa25fe62868bf8ab06e183bd0b017036b8beac863d3f1",
+  "size": 337,
+  "published_by": "IlaiSG",
+  "dependencies": [],
+  "entry": "main.pnc",
+  "category": "test"
+}

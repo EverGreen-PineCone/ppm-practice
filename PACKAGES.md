@@ -8,4 +8,4 @@ Nobody looks at packages before they appear here, so look inside one before you 
 
 | Package | What it does | Newest | By | Licence |
 |---|---|---|---|---|
-| [silly-test](packages/silly-test) | A silly package to test publishing | 1.0.0 | IlaiSG | MIT |
+| [silly-test](packages/silly-test) | A silly package to test publishing | 1.1.0 | IlaiSG | MIT |
