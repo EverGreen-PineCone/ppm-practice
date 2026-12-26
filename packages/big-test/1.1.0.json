@@ -1,0 +1,12 @@
+{
+  "name": "big-test",
+  "version": "1.1.0",
+  "description": "A silly package to test publishing",
+  "license": "MIT",
+  "sha256": "510718375fce0b7a8aac2f567cff4a46a37b8a1018b195917c63f433ebdc835d",
+  "size": 10443785,
+  "published_by": "IlaiSG",
+  "dependencies": [],
+  "entry": "main.pnc",
+  "category": "test"
+}

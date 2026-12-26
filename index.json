@@ -5,6 +5,25 @@
     "repo": "EverGreen-PineCone/ppm-practice"
   },
   "packages": {
+    "big-test": {
+      "category": "test",
+      "description": "A silly package to test publishing",
+      "license": "MIT",
+      "owner_ids": [
+        194947913
+      ],
+      "owners": [
+        "IlaiSG"
+      ],
+      "versions": {
+        "1.1.0": {
+          "dependencies": [],
+          "entry": "main.pnc",
+          "sha256": "510718375fce0b7a8aac2f567cff4a46a37b8a1018b195917c63f433ebdc835d",
+          "url": "packages/big-test/big-test-1.1.0.tar.gz"
+        }
+      }
+    },
     "silly-test": {
       "category": "test",
       "description": "A silly package to test publishing",
