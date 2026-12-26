@@ -4,7 +4,27 @@
     "github_client_id": "Iv23liOYV04hozKZSobB",
     "repo": "EverGreen-PineCone/ppm-practice"
   },
-  "packages": {},
+  "packages": {
+    "silly-test": {
+      "category": "test",
+      "description": "A silly package to test publishing",
+      "license": "MIT",
+      "owner_ids": [
+        194947913
+      ],
+      "owners": [
+        "IlaiSG"
+      ],
+      "versions": {
+        "1.0.0": {
+          "dependencies": [],
+          "entry": "main.pnc",
+          "sha256": "f313f07b2822038866d941582188754f75f99cca307a3361f8c98a46b6901720",
+          "url": "packages/silly-test/silly-test-1.0.0.tar.gz"
+        }
+      }
+    }
+  },
   "pinecone": {
     "notes": "",
     "url": "",
